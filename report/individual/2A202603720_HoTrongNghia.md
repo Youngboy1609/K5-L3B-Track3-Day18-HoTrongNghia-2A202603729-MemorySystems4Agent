@@ -67,13 +67,19 @@ python -B lab/src/benchmark.py --live-smoke
 |---|---:|
 | C1–C3 · Estimator, hồ sơ và compact | 30/30 |
 | C4 · Baseline và counter | 10/10 |
-| C5–C6 · Persistent recall, correction và tách user | 25/25 |
+| C5 · Persistent recall qua phiên | 15/15 |
+| C6 · Đính chính, nhiễu và tách user | 7/10 |
 | C7–C8 · Chỉ số và giao thức benchmark | 20/20 |
 | C9–C10 · Test cá nhân, báo cáo và log | 15/15 |
-| **Core** | **100/100** |
-| **Bonus B1–B3** | **10/10** |
+| **Core** | **97/100** |
+| B1 · Confidence threshold | 2/3 |
+| B2 · Memory decay | 3/3 |
+| B3 · Live mode | 4/4 |
+| **Bonus B1–B3** | **9/10** |
 
-Mức tự đánh giá căn cứ vào tiêu chí có bằng chứng trong repo. Điểm chính thức do người chấm xác nhận. [Rubric](../../docs/RUBRIC.md)
+Trong các ca kiểm tra bổ sung ngoài dataset, C6 trừ 3 điểm vì câu hỏi xác nhận thiếu dấu hỏi và thông tin nơi đi họp có thể ghi đè nơi ở. Agent cũng giữ nơi ở cũ khi user phủ định mà chưa cung cấp nơi ở mới. B1 trừ 1 điểm vì confidence được tính cho cả tin nhắn, nên một câu mơ hồ có thể làm mất fact được khẳng định rõ trong câu khác của cùng tin nhắn.
+
+Điểm chính thức và cách quy đổi bonus do lớp xác nhận. [Rubric](../../docs/RUBRIC.md)
 
 ## Sử dụng AI và tài liệu
 
