@@ -1,0 +1,11 @@
+Provider: openai | Model: gpt-4o-mini
+Agent | Mode | Recall | Provider input | Provider output | Recall answer
+BaselineAgent | offline | 0.00 | None | None | Mình chưa biết tên của bạn. Mình chưa biết nơi ở hiện tại của bạn.
+AdvancedAgent | offline | 1.00 | None | None | Tên của bạn là Lan Anh. Nơi ở hiện tại của bạn là Huế.
+BaselineAgent | live | 0.00 | 39 | 70 | Xin lỗi, nhưng tôi không có thông tin cá nhân của bạn. Bạn có thể cho tôi biết tên và nơi bạn sống nếu bạn muốn chia sẻ!
+AdvancedAgent | live | 1.00 | 185 | 35 | Bạn tên là Lan Anh và đang sống ở Huế.
+Live usage across four calls: 224 input, 105 output tokens
+
+B1 and B2 targeted tests
+..                                                                       [100%]
+2 passed, 7 deselected in 0.04s
